@@ -67,6 +67,37 @@ A cybersecurity project designed to:
 - Security Monitoring
 - Python Development
 
+
+---
+
+## 💻 Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,linux,html,css,js,sqlite,git,github,vscode" />
+</p>
+
+## 🔐 Cybersecurity Interests
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Network_Security-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Threat_Detection-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SOC_Operations-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OSINT-008080?style=for-the-badge" />
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Lavanyaa2026&show_icons=true&theme=tokyonight" />
+</p>
+
+---
+
+<p align="center">
+  <b>Building skills. Creating projects. Exploring cybersecurity.</b>
+</p>
+
+
 ---
 
 ### 💡 My Philosophy
