@@ -1,16 +1,78 @@
-## Hi there 👋
+# Hi, I'm Lavanya Bhushan 👋
 
-<!--
-**Lavanyaa2026/Lavanyaa2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Cybersecurity Professional | B.Tech Computer Science Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student passionate about cybersecurity, network security, and software development. I'm currently building my technical skills and working on practical projects to strengthen my understanding of security technologies.
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech Computer Science Student
+- 🔐 Aspiring SOC Analyst
+- 🛡️ Interested in Cybersecurity and Threat Detection
+- 🐍 Working with Python and Flask
+- 🐧 Exploring Linux and Networking
+- 🚀 Building practical cybersecurity projects
+
+## 🛠️ Technical Skills
+
+**Programming & Development**
+- Python
+- Flask
+- SQL
+
+**Cybersecurity**
+- Website Security Analysis
+- Security Headers
+- OSINT Fundamentals
+- Network Security Fundamentals
+
+**Tools & Platforms**
+- Linux
+- Git & GitHub
+- VS Code
+
+## 🚀 Featured Project
+
+### CyberShield — Website Security Assessment Platform
+
+A cybersecurity project designed to:
+
+- Analyze website security configurations.
+- Check HTTPS and security headers.
+- Collect public domain intelligence.
+- Identify potential security risks.
+- Generate security assessment reports.
+
+**Technologies:** Python, Flask, SQLite, HTML, CSS.
+
+*Project status: Under development.*
+
+## 🎯 Career Goals
+
+- Develop practical SOC Analyst skills.
+- Learn SIEM tools and log analysis.
+- Understand threat detection and incident response.
+- Build real-world cybersecurity projects.
+- Prepare for cybersecurity internships.
+
+## 📚 Currently Learning
+
+- SOC Operations
+- Linux Administration
+- Network Security
+- Security Monitoring
+- Python Development
+
+---
+
+### 💡 My Philosophy
+
+"Learn continuously, build practically, and improve every day."
+
+---
+
+⭐ Thank you for visiting my profile!
