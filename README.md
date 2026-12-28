@@ -5,104 +5,66 @@
        alt="Cybersecurity Banner">
 </div>
 
-# Hi, I'm Lavanya Bhushan 👋
-
-### Aspiring Cybersecurity Professional | B.Tech Computer Science Student
-
-Welcome to my GitHub profile!
-
-I'm a Computer Science student passionate about cybersecurity, network security, and software development. I'm currently building my technical skills and working on practical projects to strengthen my understanding of security technologies.
-
----
-
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science Student
-- 🔐 Aspiring SOC Analyst
-- 🛡️ Interested in Cybersecurity and Threat Detection
-- 🐍 Working with Python and Flask
-- 🐧 Exploring Linux and Networking
-- 🚀 Building practical cybersecurity projects
+Aspiring **SOC Analyst | Cybersecurity Enthusiast | B.Tech Computer Science Student**
 
-## 🛠️ Technical Skills
+I'm passionate about cybersecurity, network defense, threat detection, and security operations.
 
-**Programming & Development**
+Currently focusing on developing practical skills in Security Operations Center (SOC), Linux administration, network security, and Python programming.
+
+- 🔐 Interested in SOC Operations and Threat Detection
+- 🛡️ Learning Security Monitoring and Incident Response
+- 🐧 Exploring Linux and Network Security
+- 💻 Building practical cybersecurity projects
+- 🚀 Preparing for SOC Analyst internships
+
+**My Goal:** To become a skilled cybersecurity professional and contribute to protecting digital systems and networks.
+
+## 🛠️ Technical Skills & Tools
+
+### 💻 Programming & Development
 - Python
+- C / C++
+- HTML & CSS
 - Flask
-- SQL
 
-**Cybersecurity**
-- Website Security Analysis
-- Security Headers
-- OSINT Fundamentals
-- Network Security Fundamentals
-
-**Tools & Platforms**
+### 🐧 Operating Systems
 - Linux
-- Git & GitHub
-- VS Code
+- Windows
 
-## 🚀 Featured Project
-
-### CyberShield — Website Security Assessment Platform
-
-A cybersecurity project designed to:
-
-- Analyze website security configurations.
-- Check HTTPS and security headers.
-- Collect public domain intelligence.
-- Identify potential security risks.
-- Generate security assessment reports.
-
-**Technologies:** Python, Flask, SQLite, HTML, CSS.
-
-*Project status: Under development.*
-
-## 🎯 Career Goals
-
-- Develop practical SOC Analyst skills.
-- Learn SIEM tools and log analysis.
-- Understand threat detection and incident response.
-- Build real-world cybersecurity projects.
-- Prepare for cybersecurity internships.
-
-## 📚 Currently Learning
-
-- SOC Operations
-- Linux Administration
+### 🔐 Cybersecurity
+- SOC Operations (Learning)
 - Network Security
 - Security Monitoring
-- Python Development
+- Threat Detection
+- OSINT
+- Vulnerability Assessment
+
+### 🧰 Tools & Technologies
+- Git & GitHub
+- VS Code
+- Wireshark (Learning)
+- Nmap (Learning)
+- SQLite
+- Linux Terminal
+
+### 📚 Core Knowledge
+- Computer Networks
+- Operating Systems
+- Database Management Systems
+- Basic Networking Protocols
 
 
----
 
-## 💻 Tech Stack & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,linux,html,css,js,sqlite,git,github,vscode" />
-</p>
 
-## 🔐 Cybersecurity Interests
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Network_Security-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Threat_Detection-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SOC_Operations-6A5ACD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OSINT-008080?style=for-the-badge" />
-</p>
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lavanyaa2026&show_icons=true&theme=tokyonight" />
-</p>
 
----
+  
 
-<p align="center">
-  <b>Building skills. Creating projects. Exploring cybersecurity.</b>
-</p>
 
 
 ---
