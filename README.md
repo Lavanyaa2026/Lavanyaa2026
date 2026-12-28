@@ -1,3 +1,10 @@
+
+<p align="center">
+  <img src="Neon%20Cybersecurity%20Mountain%20banner.png" width="100%" alt="Lavanya Bhushan Cybersecurity Banner" />
+</p>
+
+---
+
 # Hi, I'm Lavanya Bhushan 👋
 
 ### Aspiring Cybersecurity Professional | B.Tech Computer Science Student
