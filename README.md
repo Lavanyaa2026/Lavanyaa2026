@@ -55,7 +55,17 @@ Currently focusing on developing practical skills in Security Operations Center 
 - Database Management Systems
 - Basic Networking Protocols
 
+## 🎯 Cybersecurity Interests
 
+- Security Operations Center (SOC)
+- Threat Detection & Analysis
+- Network Security
+- Security Information and Event Management (SIEM)
+- Incident Response
+- Digital Forensics
+- OSINT (Open-Source Intelligence)
+- Linux Security
+- Vulnerability Management
 
 
 
