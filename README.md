@@ -66,7 +66,26 @@ Currently focusing on developing practical skills in Security Operations Center 
 - OSINT (Open-Source Intelligence)
 - Linux Security
 - Vulnerability Management
+## 📚 Currently Learning
 
+- SOC Analyst Fundamentals
+- SIEM Tools & Log Analysis
+- Linux Administration
+- Network Traffic Analysis
+- Threat Detection Techniques
+- Incident Response Fundamentals
+- Python for Cybersecurity
+
+---
+
+## 🚀 Career Goals
+
+- Build strong SOC Analyst fundamentals.
+- Gain practical experience with SIEM platforms.
+- Improve threat detection and investigation skills.
+- Develop hands-on cybersecurity knowledge.
+- Secure a cybersecurity internship.
+- Continue learning and growing in cybersecurity.
 
 
 
