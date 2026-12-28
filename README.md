@@ -1,9 +1,9 @@
 
-<p align="center">
-  <img src="Neon%20Cybersecurity%20Mountain%20banner.png" width="100%" alt="Lavanya Bhushan Cybersecurity Banner" />
-</p>
-
----
+<div align="center">
+  <img src="./Neon%20Cybersecurity%20Mountain%20Banner.png"
+       width="100%"
+       alt="Cybersecurity Banner">
+</div>
 
 # Hi, I'm Lavanya Bhushan 👋
 
