@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="Neon Cybersecurity Mountain banner.png" width="100%">
-</div>
+
 <div align="center">
   <img src="./Neon%20Cybersecurity%20Mountain%20Banner.png"
        width="100%"
